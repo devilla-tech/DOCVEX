@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102238"><meta name="description" content="Herramientas PDF locales para unir, dividir, eliminar, comprimir, convertir, proteger y rotar documentos.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>DOCVEX · Herramientas PDF</title>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+<script defer src="./pdf-lib.min.js"></script><script defer src="./fflate.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="top"><a class="brand" href="#inicio" aria-label="DOCVEX, inicio"><img src="./icon-192.png" alt=""><span>DOC<span class="brand-green">VEX</span></span></a><button class="install" id="install" type="button" hidden>Instalar aplicación</button><button class="icon-button" id="about-top" aria-label="Acerca de DOCVEX" type="button"></button></header>
+<main id="main">
+<section id="home">
+<div class="intro"><img class="brand-logo" src="./logo.png" alt="Logotipo DOCVEX"><h1>Herramientas PDF</h1><p>Organiza tus documentos en un solo lugar.</p></div>
+<div class="tool-grid" id="tools"></div>
+<div class="privacy"><span id="privacy-icon"></span><span>Procesamiento local. Tus archivos no se suben a ningún servidor.</span></div>
+</section>
+<section id="workspace" hidden>
+<button class="back" id="back" type="button">← Todas las herramientas</button>
+<div class="work-heading"><div class="tool-icon" id="work-icon"></div><div><h1 id="work-title"></h1><p id="work-desc"></p></div></div>
+<div class="panel">
+<div class="drop" id="drop"><input id="file-input" type="file" hidden><span id="upload-icon"></span><strong id="drop-title">Selecciona tus archivos</strong><span id="drop-hint">o arrástralos aquí</span><button type="button" class="primary" id="select-files">Agregar archivos</button></div>
+<div id="files" class="files" aria-live="polite"></div>
+</div>
+<div class="panel options" id="options" hidden></div>
+<div class="result-bar"><div><strong id="summary">Agrega un archivo para comenzar</strong><small id="status" role="status"></small></div><button type="button" class="primary" id="process" disabled>Procesar y guardar</button></div>
+<div id="result" aria-live="polite"></div>
+</section>
+</main>
+<footer><span>DOCVEX · Versión 1.1 Web</span><a href="https://www.youtube.com/@villa.ex3?sub_confirmation=1" target="_blank" rel="noopener noreferrer">▶ Suscríbete</a></footer>
+</div>
+<dialog id="about"><div class="dialog-head"><h2>Acerca de DOCVEX</h2><button class="icon-button" id="close-about" aria-label="Cerrar">✕</button></div><img src="./logo.png" alt="DOCVEX" class="about-logo"><p>Suite de herramientas PDF que procesa tus archivos en el dispositivo.</p><p><strong>Francisco Villa</strong><br>Versión 1.1 Web · © 2026</p><p>Instálala desde el menú de tu navegador. En iPhone: Compartir → Añadir a pantalla de inicio.</p><a class="primary youtube" href="https://www.youtube.com/@villa.ex3?sub_confirmation=1" target="_blank" rel="noopener noreferrer">▶ Suscríbete en YouTube</a><p class="muted">La aplicación puede trabajar sin conexión después de la primera carga completa.</p></dialog>
+</body>
+</html>
